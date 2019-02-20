@@ -1,5 +1,6 @@
-Welcome to the Document-Bot-Ban-Hang wiki!
+Hướng dẫn cách sử dụng SDK Bot Bán Hàng lên Web. Để có thể lấy thông tin người dùng, sản phẩm, danh mục, tạo đơn hàng, tạo order, tạo contact, kích hoạt kịch bản.
 
-Guide: 
+Guide:  
 
-[1. Get Started](https://github.com/botbanhang/Document-Bot-Ban-Hang/wiki/1.-Get-Started)
+[1. Bắt đầu](https://github.com/botbanhang/Document-Bot-Ban-Hang/wiki/1.-Get-Started)
+[2. Hiển thị thông tin người dùng](https://github.com/botbanhang/Document-Bot-Ban-Hang/wiki/1.-Get-Started)
