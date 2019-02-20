@@ -3,4 +3,5 @@ Hướng dẫn cách sử dụng SDK Bot Bán Hàng lên Web. Để có thể l�
 Guide:  
 
 [1. Bắt đầu](https://github.com/botbanhang/Document-Bot-Ban-Hang/wiki/1.-Get-Started)
+
 [2. Hiển thị thông tin người dùng](https://github.com/botbanhang/Document-Bot-Ban-Hang/wiki/1.-Get-Started)
